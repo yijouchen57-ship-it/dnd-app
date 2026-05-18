@@ -175,7 +175,7 @@ ${diceNote}
   if(apiKey)headers["x-api-key"]=apiKey.trim();
   let res;
   try{
-    res=await fetch("https://api.anthropic.com/v1/messages",{method:"POST",headers,body:JSON.stringify({model:"claude-sonnet-4-20250514",max_tokens:1000,system,messages})});
+    res=await fetch("https://api.anthropic.com/v1/messages",{method:"POST",headers,body:JSON.stringify({model:"claude-sonnet-4-5",max_tokens:1000,system,messages})});
   }catch(networkErr){throw new Error(`網路錯誤：${networkErr.message}`);}
   if(!res.ok){
     let errMsg=`HTTP ${res.status}`;
